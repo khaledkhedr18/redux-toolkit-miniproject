@@ -1,0 +1,67 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "sm burger",
+      "count": 5,
+      "price": 100,
+      "isInCart": false,
+      "categoryId": 3
+    },
+    {
+      "id": "2",
+      "title": "sm water",
+      "count": 2,
+      "price": 10,
+      "isInCart": false,
+      "categoryId": 1
+    },
+    {
+      "id": "3",
+      "title": "sm fries",
+      "count": 5,
+      "price": 25,
+      "isInCart": false,
+      "categoryId": 2
+    },
+    {
+      "id": "4",
+      "title": "md burger",
+      "count": 5,
+      "price": 150,
+      "isInCart": false,
+      "categoryId": 3
+    },
+    {
+      "title": "md water",
+      "price": 15,
+      "categoryId": 1,
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "title": "md fries",
+      "count": 2,
+      "price": 35,
+      "isInCart": false,
+      "categoryId": 2
+    },
+    {
+      "id": "7",
+      "title": " lg burger",
+      "count": 5,
+      "price": 200,
+      "isInCart": false,
+      "categoryId": 3
+    },
+    {
+      "id": "8",
+      "title": "lg water",
+      "count": 2,
+      "price": 20,
+      "isInCart": false,
+      "categoryId": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
